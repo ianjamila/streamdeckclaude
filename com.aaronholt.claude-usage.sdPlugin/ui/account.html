@@ -45,9 +45,10 @@
       <select id="account">
         <option value="me">ME — jamilaian21@gmail.com</option>
         <option value="ew">EWI — eaglewatch9002@eaglewatch.ph</option>
+        <option value="hr">HR — hr@eaglewatch.ph</option>
       </select>
     </div>
-    <p class="hint">EWI reads the login from <code>claude-ew</code> (~/.claude-eaglewatch).</p>
+    <p class="hint">EWI reads the login from <code>claude-ew</code> (~/.claude-eaglewatch); HR from <code>claude-hr</code> (~/.claude-hr).</p>
 
     <div class="item">
       <label for="openIn">Tap opens in</label>
@@ -70,7 +71,7 @@
       // Stream Deck calls this global when the Property Inspector opens.
       function connectElgatoStreamDeckSocket(port, uuid, registerEvent, _info, actionInfo) {
         // Keep in sync with the emails in ACCOUNTS (src/accounts.ts).
-        const EMAILS = { me: "jamilaian21@gmail.com", ew: "eaglewatch9002@eaglewatch.ph" };
+        const EMAILS = { me: "jamilaian21@gmail.com", ew: "eaglewatch9002@eaglewatch.ph", hr: "hr@eaglewatch.ph" };
         const select = document.getElementById("account");
         const openIn = document.getElementById("openIn");
         const profile = document.getElementById("chromeProfile");
