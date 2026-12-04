@@ -24,6 +24,12 @@ export const ACCOUNTS: readonly Account[] = [
     configDir: join(homedir(), ".claude-eaglewatch"),
     email: "eaglewatch9002@eaglewatch.ph",
   },
+  {
+    id: "hr",
+    badge: "HR",
+    configDir: join(homedir(), ".claude-hr"),
+    email: "hr@eaglewatch.ph",
+  },
 ];
 
 export const DEFAULT_ACCOUNT = ACCOUNTS[0];
